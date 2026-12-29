@@ -1,4 +1,6 @@
-# QuickLensTranslator
+# jessonwilldoTranslator
+
+> 作者：[@jessonwilldo](https://x.com/jessonwilldo)
 
 一个极简、免费、开源的 Windows 桌面 AI 划词 / 悬停翻译小工具。
 
