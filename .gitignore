@@ -1,0 +1,10 @@
+bin/
+obj/
+publish/
+release/
+*.user
+*.suo
+*.pdb
+.vs/
+.vscode/
+appsettings.local.json
